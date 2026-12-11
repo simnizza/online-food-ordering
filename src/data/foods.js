@@ -1,3 +1,5 @@
+const base = import.meta.env.BASE_URL;
+
 export const CATEGORIES = ["All", "Rice", "Noodle", "Fast Food", "Drink"];
 
 export const FOODS = [
@@ -7,7 +9,7 @@ export const FOODS = [
     category: "Rice",
     price: 3.0,
     available: true,
-    image: "/images/Fried Rice.png",
+    image: `${base}images/Fried Rice.png`,
     description: "Classic wok-fried rice with egg, vegetables, and savory seasoning.",
   },
   {
@@ -16,7 +18,7 @@ export const FOODS = [
     category: "Noodle",
     price: 4.0,
     available: true,
-    image: "/images/Beef Noodle.png",
+    image: `${base}images/Beef Noodle.png`,
     description: "Tender beef slices served with noodles in a rich aromatic broth.",
   },
   {
@@ -25,7 +27,7 @@ export const FOODS = [
     category: "Fast Food",
     price: 3.5,
     available: true,
-    image: "/images/Chicken Burger.png",
+    image: `${base}images/Chicken Burger.png`,
     description: "Crispy chicken fillet with fresh lettuce, sauce, and toasted bun.",
   },
   {
@@ -34,7 +36,7 @@ export const FOODS = [
     category: "Drink",
     price: 1.5,
     available: true,
-    image: "/images/Orange Juice.png",
+    image: `${base}images/Orange Juice.png`,
     description: "Chilled, refreshing orange juice served over ice.",
   },
   {
@@ -43,7 +45,7 @@ export const FOODS = [
     category: "Fast Food",
     price: 7.0,
     available: false,
-    image: "/images/Pizza.png",
+    image: `${base}images/Pizza.png`,
     description: "Cheesy baked pizza topped with savory ingredients.",
   },
   {
@@ -52,7 +54,7 @@ export const FOODS = [
     category: "Rice",
     price: 3.25,
     available: true,
-    image: "/images/grilled-pork-rice.jpg",
+    image: `${base}images/Grilled Pork Rice.png`,
     description: "Marinated grilled pork served over steamed rice with pickled veggies.",
   },
   {
@@ -61,7 +63,7 @@ export const FOODS = [
     category: "Noodle",
     price: 3.75,
     available: true,
-    image: "/images/spicy-noodles.jpg",
+    image: `${base}images/Spicy Stir-Fried Noodles.png`,
     description: "Savory stir-fried noodles tossed with crisp greens and chili heat.",
   },
   {
@@ -70,7 +72,7 @@ export const FOODS = [
     category: "Fast Food",
     price: 2.0,
     available: true,
-    image: "/images/french-fries.jpg",
+    image: `${base}images/Crispy French Fries.png`,
     description: "Golden crispy potato fries seasoned lightly with salt.",
   },
   {
@@ -79,7 +81,7 @@ export const FOODS = [
     category: "Drink",
     price: 1.75,
     available: true,
-    image: "/images/iced-lemon-tea.jpg",
+    image: `${base}images/Iced Lemon Tea.png`,
     description: "Cool brewed tea with a bright squeeze of fresh lemon.",
   },
 ];
