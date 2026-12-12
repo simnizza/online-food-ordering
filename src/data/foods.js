@@ -44,7 +44,7 @@ export const FOODS = [
     name: "Pizza",
     category: "Fast Food",
     price: 7.0,
-    available: true,
+    available: false,
     image: `${base}images/Pizza.png`,
     description: "Cheesy baked pizza topped with savory ingredients.",
   },
