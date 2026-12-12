@@ -44,7 +44,7 @@ export const FOODS = [
     name: "Pizza",
     category: "Fast Food",
     price: 7.0,
-    available: false,
+    available: true,
     image: `${base}images/Pizza.png`,
     description: "Cheesy baked pizza topped with savory ingredients.",
   },
@@ -54,7 +54,7 @@ export const FOODS = [
     category: "Rice",
     price: 3.25,
     available: true,
-    image: `${base}images/Grilled Pork Rice.png`,
+    image: `${base}images/grilled-pork-rice.png`,
     description: "Marinated grilled pork served over steamed rice with pickled veggies.",
   },
   {
@@ -63,7 +63,7 @@ export const FOODS = [
     category: "Noodle",
     price: 3.75,
     available: true,
-    image: `${base}images/Spicy Stir-Fried Noodles.png`,
+    image: `${base}images/spicy-noodles.png`,
     description: "Savory stir-fried noodles tossed with crisp greens and chili heat.",
   },
   {
@@ -72,7 +72,7 @@ export const FOODS = [
     category: "Fast Food",
     price: 2.0,
     available: true,
-    image: `${base}images/Crispy French Fries.png`,
+    image: `${base}images/french-fries.png`,
     description: "Golden crispy potato fries seasoned lightly with salt.",
   },
   {
@@ -81,7 +81,7 @@ export const FOODS = [
     category: "Drink",
     price: 1.75,
     available: true,
-    image: `${base}images/Iced Lemon Tea.png`,
+    image: `${base}images/iced-lemon-tea.png`,
     description: "Cool brewed tea with a bright squeeze of fresh lemon.",
   },
 ];
